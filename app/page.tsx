@@ -21,8 +21,8 @@ export default function HomePage() {
             "@type": "Organization",
             name: "Volt Designs & Acoustics",
             legalName: "Volt Designs & Acoustics",
-            url: "https://voltdesigns.co",
-            logo: "https://voltdesigns.co/logo.png",
+            url: "https://voltdesignsng.com",
+            logo: "https://voltdesignsng.com/logo.png",
             description:
               "Volt Designs & Acoustics provides ACP, WPC, CNC, acoustic design, noise control, acoustic treatment, and specialist interior finishing solutions in Nigeria.",
             areaServed: "Nigeria",

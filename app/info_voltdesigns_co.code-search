@@ -1,0 +1,14 @@
+# Query: info@voltdesigns.co
+# ContextLines: 1
+
+3 results - 2 files
+
+app/about-us/page.tsx:
+  36          <p className="text-white/80 text-sm mt-2">
+  37:           Email: <a href="mailto:info@voltdesignsng.com" className="underline">info@voltdesigns.co</a> ·
+  38            Phone/WhatsApp: <a href="tel:+2347963859211" className="underline">+234 706 385 9211</a>
+
+app/contact/page.tsx:
+  13            <h3 className="font-semibold">Reach us</h3>
+  14:           <p>Email: <a className="underline" href="mailto:info@voldesignsng.com">info@voltdesigns.co</a></p>
+  15            <p>Phone/WhatsApp: <a className="underline" href="tel:+2347063859211">+234 706 385 9211</a></p>

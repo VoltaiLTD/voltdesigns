@@ -37,7 +37,6 @@ export default function DesktopHeader({ className = "" }: Props) {
       <NavPill href="/about-us">About</NavPill>
       <NavPill href="/blog">Blog</NavPill>
       <NavPill href="/contact">Contact</NavPill>
-p
       {/* Emphasized CTA */}
       <Link
         href="/get-a-quote"

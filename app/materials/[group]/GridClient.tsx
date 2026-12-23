@@ -6,14 +6,20 @@ import Link from "next/link";
 import type { MaterialItem } from "@/lib/materials";
 
 export default function GridClient({
+  group,
   items,
-  groupLabel,
+  title,
+  description,
 }: {
+  group: "acp" | "wpc" | "acoustic";
   items: MaterialItem[];
-  groupLabel: string;
+  title: string;
+  description: string;
 }) {
   const [selected, setSelected] = useState<string[]>([]);
   const [activeItem, setActiveItem] = useState<MaterialItem | null>(null);
+
+  const groupLabel = title;
 
   // Close modal with Escape key
   useEffect(() => {
